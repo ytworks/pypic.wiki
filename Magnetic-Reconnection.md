@@ -99,8 +99,10 @@ the centres of the magnetic islands (plasmoids).
 ![field lines at six times](images/reconnection/fieldlines.png)
 
 `pair_sigma10_large` (second realization). J_z with the field lines (the same contour levels of A_z in
-every panel) at the times when the reconnected flux of the lower sheet reaches 0, 15, 40, 65, 90 and 100 %
-of its final value, and Ψ(t) below with those times marked.
+every panel) at t = 0 and at the times when the reconnected flux of the lower sheet reaches 15, 40, 65 and
+90 % of its final value, and at the end; Ψ(t) below with those times marked. Ψ = A(O) − A(X) is measured
+between the marked points themselves (the main O point and the deepest X point of the lower sheet), so the
+curve starts when the tearing has made X and O points (before that there is nothing to measure).
 
 - **t = 0**: the field lines are straight and antiparallel across each sheet: the Harris equilibrium.
 - **Tearing**: the sheets break into a chain of X points (×) and small islands (○); the field lines
@@ -172,11 +174,11 @@ python examples/reconnection/analyze.py output/wiki/reconnection/pair_sigma10 --
 
 ## Data provenance
 
-| case | data | simulation commit | run id | started | GPU | recorded evidence |
-|---|---|---|---|---|---|---|
-| `pair_sigma10` | fresh run | `a8caa8f69` | c3f0cc43 | 2026-11-10T02:07:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `pair_sigma10_large` | recorded production run | `200af1306` | — | 2026-11-09T23:06:33+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-09-200af1306-example-reconnection-pair_sigma10_large.json` |
-| `pair_sigma10_large_run2` | recorded production run | `d9637cd9f` | e879cfd6 | 2026-11-10T00:33:10+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-10-d9637cd9f-example-reconnection-pair_sigma10_large-run-e879cfd6.json` |
+| case | data | simulation commit | run id | started | GPU | output directory | recorded evidence |
+|---|---|---|---|---|---|---|---|
+| `pair_sigma10` | fresh run | `a8caa8f69` | c3f0cc43 | 2026-11-10T02:07:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/reconnection/pair_sigma10` | — |
+| `pair_sigma10_large` | recorded production run | `200af1306` | — | 2026-11-09T23:06:33+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/reconnection/pair_sigma10_large` | `bench/results/2026-11-09-200af1306-example-reconnection-pair_sigma10_large.json` |
+| `pair_sigma10_large_run2` | recorded production run | `d9637cd9f` | e879cfd6 | 2026-11-10T00:33:10+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/reconnection/pair_sigma10_large_run2` | `bench/results/2026-11-10-d9637cd9f-example-reconnection-pair_sigma10_large-run-e879cfd6.json` |
 
 ## References
 
@@ -190,4 +192,4 @@ python examples/reconnection/analyze.py output/wiki/reconnection/pair_sigma10 --
   Nuovo Cimento 23, 115 (1962).
 
 ---
-*Numbers, charts and animations of this article: analysis commit `a80002056`, 2026-11-10.*
+*Numbers, charts and animations of this article: analysis commit `8e9762398`, 2026-11-10.*

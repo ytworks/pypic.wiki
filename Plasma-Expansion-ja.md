@@ -140,12 +140,12 @@ python examples/plasma_expansion/analyze.py output/wiki/plasma_expansion/isother
 
 ## データの出所
 
-| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 記録済みエビデンス |
-|---|---|---|---|---|---|---|
-| `isothermal_hydrogen` | 新規実行 | `a8caa8f69` | 6f434b70 | 2026-11-10T02:14:55+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `isothermal` | 新規実行 | `a8caa8f69` | fb481248 | 2026-11-10T02:16:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `thin_foil` | 新規実行 | `a8caa8f69` | d2f92e4a | 2026-11-10T02:08:25+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `isothermal_hydrogen_long` | 記録済み本番実行 | `200af1306` | — | 2026-11-09T22:48:03+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-09-200af1306-example-plasma_expansion-isothermal_hydrogen_long.json` |
+| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 出力ディレクトリ | 記録済みエビデンス |
+|---|---|---|---|---|---|---|---|
+| `isothermal_hydrogen` | 新規実行 | `a8caa8f69` | 6f434b70 | 2026-11-10T02:14:55+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_expansion/isothermal_hydrogen` | — |
+| `isothermal` | 新規実行 | `a8caa8f69` | fb481248 | 2026-11-10T02:16:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_expansion/isothermal` | — |
+| `thin_foil` | 新規実行 | `a8caa8f69` | d2f92e4a | 2026-11-10T02:08:25+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_expansion/thin_foil` | — |
+| `isothermal_hydrogen_long` | 記録済み本番実行 | `200af1306` | — | 2026-11-09T22:48:03+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/plasma_expansion/isothermal_hydrogen_long` | `bench/results/2026-11-09-200af1306-example-plasma_expansion-isothermal_hydrogen_long.json` |
 
 ## 参考文献
 

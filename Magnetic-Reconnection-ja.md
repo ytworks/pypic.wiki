@@ -90,8 +90,10 @@ Sironi & Spitkovsky（2014）は σ = 1、3、10、50 で p ≈ 4、3、2、1.5 
 
 ![6 つの時刻の磁力線](images/reconnection/fieldlines.png)
 
-`pair_sigma10_large`（2 つ目の実現）。下側シートのつなぎ変わった磁束が最終値の 0、15、40、65、90、100 % に
-達した時刻の J_z と磁力線（全パネルで A_z の同じ等高線値）、下段はそれらの時刻を印した Ψ(t) です。
+`pair_sigma10_large`（2 つ目の実現）。t = 0、下側シートのつなぎ変わった磁束が最終値の 15、40、65、90 % に
+達した時刻、および終了時の J_z と磁力線（全パネルで A_z の同じ等高線値）、下段はそれらの時刻を印した Ψ(t)
+です。Ψ = A(O) − A(X) は印を付けた点そのもの（下側シートの主 O 点と最も深い X 点）の間で測るので、テアリング
+で X 点と O 点ができてから曲線が始まります（それ以前は測る対象がありません）。
 
 - **t = 0**: 磁力線は各シートをはさんでまっすぐ逆向きに走っています。Harris 平衡です。
 - **テアリング**: シートが X 点（×）と小さな島（○）の列にちぎれ、X 点で交差していた磁力線は島を囲む閉じた
@@ -160,11 +162,11 @@ python examples/reconnection/analyze.py output/wiki/reconnection/pair_sigma10 --
 
 ## データの出所
 
-| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 記録済みエビデンス |
-|---|---|---|---|---|---|---|
-| `pair_sigma10` | 新規実行 | `a8caa8f69` | c3f0cc43 | 2026-11-10T02:07:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `pair_sigma10_large` | 記録済み本番実行 | `200af1306` | — | 2026-11-09T23:06:33+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-09-200af1306-example-reconnection-pair_sigma10_large.json` |
-| `pair_sigma10_large_run2` | 記録済み本番実行 | `d9637cd9f` | e879cfd6 | 2026-11-10T00:33:10+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-10-d9637cd9f-example-reconnection-pair_sigma10_large-run-e879cfd6.json` |
+| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 出力ディレクトリ | 記録済みエビデンス |
+|---|---|---|---|---|---|---|---|
+| `pair_sigma10` | 新規実行 | `a8caa8f69` | c3f0cc43 | 2026-11-10T02:07:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/reconnection/pair_sigma10` | — |
+| `pair_sigma10_large` | 記録済み本番実行 | `200af1306` | — | 2026-11-09T23:06:33+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/reconnection/pair_sigma10_large` | `bench/results/2026-11-09-200af1306-example-reconnection-pair_sigma10_large.json` |
+| `pair_sigma10_large_run2` | 記録済み本番実行 | `d9637cd9f` | e879cfd6 | 2026-11-10T00:33:10+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/reconnection/pair_sigma10_large_run2` | `bench/results/2026-11-10-d9637cd9f-example-reconnection-pair_sigma10_large-run-e879cfd6.json` |
 
 ## 参考文献
 
@@ -178,4 +180,4 @@ python examples/reconnection/analyze.py output/wiki/reconnection/pair_sigma10 --
   Nuovo Cimento 23, 115 (1962).
 
 ---
-*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*
+*この記事の数値・図・動画はコミット `8e9762398` の解析コードで 2026-11-10 に生成しました。*

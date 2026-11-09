@@ -160,13 +160,13 @@ python examples/landau_damping/analyze.py output/wiki/landau_damping/landau --mo
 
 ## データの出所
 
-| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 記録済みエビデンス |
-|---|---|---|---|---|---|---|
-| `landau` | 新規実行 | `a8caa8f69` | 5dafbd51 | 2026-11-10T02:09:54+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `nonlinear` | 新規実行 | `a8caa8f69` | f99bfa06 | 2026-11-10T02:11:37+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `dawson` | 新規実行 | `a8caa8f69` | ebb6b7ff | 2026-11-10T02:13:46+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `wavebreaking` | 新規実行 | `a8caa8f69` | 5cc8fca9 | 2026-11-10T02:14:14+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `relativistic` | 新規実行 | `a8caa8f69` | ba89a79a | 2026-11-10T02:14:40+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
+| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 出力ディレクトリ | 記録済みエビデンス |
+|---|---|---|---|---|---|---|---|
+| `landau` | 新規実行 | `a8caa8f69` | 5dafbd51 | 2026-11-10T02:09:54+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/landau` | — |
+| `nonlinear` | 新規実行 | `a8caa8f69` | f99bfa06 | 2026-11-10T02:11:37+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/nonlinear` | — |
+| `dawson` | 新規実行 | `a8caa8f69` | ebb6b7ff | 2026-11-10T02:13:46+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/dawson` | — |
+| `wavebreaking` | 新規実行 | `a8caa8f69` | 5cc8fca9 | 2026-11-10T02:14:14+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/wavebreaking` | — |
+| `relativistic` | 新規実行 | `a8caa8f69` | ba89a79a | 2026-11-10T02:14:40+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/relativistic` | — |
 
 ## 参考文献
 

@@ -162,12 +162,12 @@ python examples/relativistic_shock/analyze.py output/wiki/relativistic_shock/pai
 
 ## Data provenance
 
-| case | data | simulation commit | run id | started | GPU | recorded evidence |
-|---|---|---|---|---|---|---|
-| `pair_2d` | fresh run | `a8caa8f69` | f65a178a | 2026-11-10T02:07:06+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `pair_2d_long` | recorded production run | `200af1306` | — | 2026-11-09T22:55:51+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-09-200af1306-example-relativistic_shock-pair_2d_long.json` |
-| `pair_2d_long_run2` | recorded production run | `20b2e74c1` | 40c0ca85 | 2026-11-10T00:44:43+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-10-20b2e74c1-example-relativistic_shock-pair_2d_long-run-40c0ca85.json` |
-| `pair_3d` | recorded production run | `3bec889ef` | — | 2026-11-09T22:17:18+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-09-3bec889ef-example-relativistic_shock-pair_3d.json` |
+| case | data | simulation commit | run id | started | GPU | output directory | recorded evidence |
+|---|---|---|---|---|---|---|---|
+| `pair_2d` | fresh run | `a8caa8f69` | f65a178a | 2026-11-10T02:07:06+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/relativistic_shock/pair_2d` | — |
+| `pair_2d_long` | recorded production run | `200af1306` | — | 2026-11-09T22:55:51+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_2d_long` | `bench/results/2026-11-09-200af1306-example-relativistic_shock-pair_2d_long.json` |
+| `pair_2d_long_run2` | recorded production run | `20b2e74c1` | 40c0ca85 | 2026-11-10T00:44:43+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_2d_long_run2` | `bench/results/2026-11-10-20b2e74c1-example-relativistic_shock-pair_2d_long-run-40c0ca85.json` |
+| `pair_3d` | recorded production run | `3bec889ef` | — | 2026-11-09T22:17:18+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_3d` | `bench/results/2026-11-09-3bec889ef-example-relativistic_shock-pair_3d.json` |
 
 ## References
 

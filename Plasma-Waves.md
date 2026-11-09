@@ -175,12 +175,12 @@ python examples/plasma_waves/analyze.py output/wiki/plasma_waves/unmagnetized --
 
 ## Data provenance
 
-| case | data | simulation commit | run id | started | GPU | recorded evidence |
-|---|---|---|---|---|---|---|
-| `unmagnetized` | fresh run | `a8caa8f69` | 22186fc9 | 2026-11-10T02:00:01+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `perpendicular` | fresh run | `a8caa8f69` | 3f66198a | 2026-11-10T02:00:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `parallel` | fresh run | `a8caa8f69` | 18f46532 | 2026-11-10T02:08:10+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `ion_acoustic` | fresh run | `a8caa8f69` | ac4405de | 2026-11-10T02:05:19+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
+| case | data | simulation commit | run id | started | GPU | output directory | recorded evidence |
+|---|---|---|---|---|---|---|---|
+| `unmagnetized` | fresh run | `a8caa8f69` | 22186fc9 | 2026-11-10T02:00:01+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_waves/unmagnetized` | — |
+| `perpendicular` | fresh run | `a8caa8f69` | 3f66198a | 2026-11-10T02:00:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_waves/perpendicular` | — |
+| `parallel` | fresh run | `a8caa8f69` | 18f46532 | 2026-11-10T02:08:10+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_waves/parallel` | — |
+| `ion_acoustic` | fresh run | `a8caa8f69` | ac4405de | 2026-11-10T02:05:19+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_waves/ion_acoustic` | — |
 
 ## References
 

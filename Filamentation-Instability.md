@@ -125,10 +125,10 @@ python examples/filamentation/analyze.py output/wiki/filamentation/pair --movie
 
 ## Data provenance
 
-| case | data | simulation commit | run id | started | GPU | recorded evidence |
-|---|---|---|---|---|---|---|
-| `pair` | fresh run | `a8caa8f69` | 49024833 | 2026-11-10T02:06:31+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `electron_ion` | fresh run | `a8caa8f69` | 4115c55b | 2026-11-10T02:06:51+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
+| case | data | simulation commit | run id | started | GPU | output directory | recorded evidence |
+|---|---|---|---|---|---|---|---|
+| `pair` | fresh run | `a8caa8f69` | 49024833 | 2026-11-10T02:06:31+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/filamentation/pair` | — |
+| `electron_ion` | fresh run | `a8caa8f69` | 4115c55b | 2026-11-10T02:06:51+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/filamentation/electron_ion` | — |
 
 ## References
 

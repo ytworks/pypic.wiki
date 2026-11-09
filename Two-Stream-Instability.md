@@ -182,13 +182,13 @@ the checked-in `docs/wiki/data.json`.
 
 ## Data provenance
 
-| case | data | simulation commit | run id | started | GPU | recorded evidence |
-|---|---|---|---|---|---|---|
-| `ei` | fresh run | `a8caa8f69` | 2e46e170 | 2026-11-10T02:00:00+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `ep` | fresh run | `a8caa8f69` | 8fbd39e5 | 2026-11-10T02:00:23+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `eip` | fresh run | `a8caa8f69` | b8d4c426 | 2026-11-10T02:00:43+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `ei_implicit` | fresh run | `a8caa8f69` | 05e1ac93 | 2026-11-10T02:01:32+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `buneman` | fresh run | `a8caa8f69` | 889ac06c | 2026-11-10T02:05:19+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
+| case | data | simulation commit | run id | started | GPU | output directory | recorded evidence |
+|---|---|---|---|---|---|---|---|
+| `ei` | fresh run | `a8caa8f69` | 2e46e170 | 2026-11-10T02:00:00+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/ei` | — |
+| `ep` | fresh run | `a8caa8f69` | 8fbd39e5 | 2026-11-10T02:00:23+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/ep` | — |
+| `eip` | fresh run | `a8caa8f69` | b8d4c426 | 2026-11-10T02:00:43+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/eip` | — |
+| `ei_implicit` | fresh run | `a8caa8f69` | 05e1ac93 | 2026-11-10T02:01:32+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/ei_implicit` | — |
+| `buneman` | fresh run | `a8caa8f69` | 889ac06c | 2026-11-10T02:05:19+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/buneman` | — |
 
 ## References
 

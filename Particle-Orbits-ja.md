@@ -124,18 +124,18 @@ python examples/particle_orbits/analyze.py output/wiki/particle_orbits/plane_wav
 
 ## データの出所
 
-| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 記録済みエビデンス |
-|---|---|---|---|---|---|---|
-| `gyration` | 新規実行 | `a8caa8f69` | bb905789 | 2026-11-10T02:05:24+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `gyration` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | 7eb1f5b3 | 2026-11-10T02:05:27+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `exb` | 新規実行 | `a8caa8f69` | 332fc359 | 2026-11-10T02:05:32+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `exb` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | a746a62a | 2026-11-10T02:05:37+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `hyperbolic` | 新規実行 | `a8caa8f69` | 823a0810 | 2026-11-10T02:05:46+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `hyperbolic` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | 23578918 | 2026-11-10T02:05:51+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `e_gt_b` | 新規実行 | `a8caa8f69` | 78b16080 | 2026-11-10T02:06:01+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `e_gt_b` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | f26527e9 | 2026-11-10T02:06:06+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `plane_wave` | 新規実行 | `a8caa8f69` | eacd3577 | 2026-11-10T02:06:15+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `plane_wave` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | e09fa084 | 2026-11-10T02:06:21+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
+| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 出力ディレクトリ | 記録済みエビデンス |
+|---|---|---|---|---|---|---|---|
+| `gyration` | 新規実行 | `a8caa8f69` | bb905789 | 2026-11-10T02:05:24+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/gyration` | — |
+| `gyration` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | 7eb1f5b3 | 2026-11-10T02:05:27+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/gyration_half` | — |
+| `exb` | 新規実行 | `a8caa8f69` | 332fc359 | 2026-11-10T02:05:32+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/exb` | — |
+| `exb` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | a746a62a | 2026-11-10T02:05:37+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/exb_half` | — |
+| `hyperbolic` | 新規実行 | `a8caa8f69` | 823a0810 | 2026-11-10T02:05:46+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/hyperbolic` | — |
+| `hyperbolic` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | 23578918 | 2026-11-10T02:05:51+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/hyperbolic_half` | — |
+| `e_gt_b` | 新規実行 | `a8caa8f69` | 78b16080 | 2026-11-10T02:06:01+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/e_gt_b` | — |
+| `e_gt_b` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | f26527e9 | 2026-11-10T02:06:06+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/e_gt_b_half` | — |
+| `plane_wave` | 新規実行 | `a8caa8f69` | eacd3577 | 2026-11-10T02:06:15+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/plane_wave` | — |
+| `plane_wave` (細分化実行（Δt/2）) | 新規実行 | `a8caa8f69` | e09fa084 | 2026-11-10T02:06:21+09:00 | 1 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/particle_orbits/plane_wave_half` | — |
 
 ## 参考文献
 

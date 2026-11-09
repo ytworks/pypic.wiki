@@ -155,12 +155,12 @@ python examples/relativistic_shock/analyze.py output/wiki/relativistic_shock/pai
 
 ## データの出所
 
-| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 記録済みエビデンス |
-|---|---|---|---|---|---|---|
-| `pair_2d` | 新規実行 | `a8caa8f69` | f65a178a | 2026-11-10T02:07:06+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `pair_2d_long` | 記録済み本番実行 | `200af1306` | — | 2026-11-09T22:55:51+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-09-200af1306-example-relativistic_shock-pair_2d_long.json` |
-| `pair_2d_long_run2` | 記録済み本番実行 | `20b2e74c1` | 40c0ca85 | 2026-11-10T00:44:43+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-10-20b2e74c1-example-relativistic_shock-pair_2d_long-run-40c0ca85.json` |
-| `pair_3d` | 記録済み本番実行 | `3bec889ef` | — | 2026-11-09T22:17:18+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `bench/results/2026-11-09-3bec889ef-example-relativistic_shock-pair_3d.json` |
+| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 出力ディレクトリ | 記録済みエビデンス |
+|---|---|---|---|---|---|---|---|
+| `pair_2d` | 新規実行 | `a8caa8f69` | f65a178a | 2026-11-10T02:07:06+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/relativistic_shock/pair_2d` | — |
+| `pair_2d_long` | 記録済み本番実行 | `200af1306` | — | 2026-11-09T22:55:51+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_2d_long` | `bench/results/2026-11-09-200af1306-example-relativistic_shock-pair_2d_long.json` |
+| `pair_2d_long_run2` | 記録済み本番実行 | `20b2e74c1` | 40c0ca85 | 2026-11-10T00:44:43+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_2d_long_run2` | `bench/results/2026-11-10-20b2e74c1-example-relativistic_shock-pair_2d_long-run-40c0ca85.json` |
+| `pair_3d` | 記録済み本番実行 | `3bec889ef` | — | 2026-11-09T22:17:18+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_3d` | `bench/results/2026-11-09-3bec889ef-example-relativistic_shock-pair_3d.json` |
 
 ## 参考文献
 

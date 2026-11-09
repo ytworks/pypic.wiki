@@ -173,13 +173,13 @@ python examples/two_stream/analyze.py output/wiki/two_stream/ei --movie
 
 ## データの出所
 
-| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 記録済みエビデンス |
-|---|---|---|---|---|---|---|
-| `ei` | 新規実行 | `a8caa8f69` | 2e46e170 | 2026-11-10T02:00:00+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `ep` | 新規実行 | `a8caa8f69` | 8fbd39e5 | 2026-11-10T02:00:23+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `eip` | 新規実行 | `a8caa8f69` | b8d4c426 | 2026-11-10T02:00:43+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `ei_implicit` | 新規実行 | `a8caa8f69` | 05e1ac93 | 2026-11-10T02:01:32+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `buneman` | 新規実行 | `a8caa8f69` | 889ac06c | 2026-11-10T02:05:19+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
+| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 出力ディレクトリ | 記録済みエビデンス |
+|---|---|---|---|---|---|---|---|
+| `ei` | 新規実行 | `a8caa8f69` | 2e46e170 | 2026-11-10T02:00:00+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/ei` | — |
+| `ep` | 新規実行 | `a8caa8f69` | 8fbd39e5 | 2026-11-10T02:00:23+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/ep` | — |
+| `eip` | 新規実行 | `a8caa8f69` | b8d4c426 | 2026-11-10T02:00:43+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/eip` | — |
+| `ei_implicit` | 新規実行 | `a8caa8f69` | 05e1ac93 | 2026-11-10T02:01:32+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/ei_implicit` | — |
+| `buneman` | 新規実行 | `a8caa8f69` | 889ac06c | 2026-11-10T02:05:19+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/two_stream/buneman` | — |
 
 ## 参考文献
 

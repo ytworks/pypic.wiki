@@ -171,13 +171,13 @@ python examples/landau_damping/analyze.py output/wiki/landau_damping/landau --mo
 
 ## Data provenance
 
-| case | data | simulation commit | run id | started | GPU | recorded evidence |
-|---|---|---|---|---|---|---|
-| `landau` | fresh run | `a8caa8f69` | 5dafbd51 | 2026-11-10T02:09:54+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `nonlinear` | fresh run | `a8caa8f69` | f99bfa06 | 2026-11-10T02:11:37+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `dawson` | fresh run | `a8caa8f69` | ebb6b7ff | 2026-11-10T02:13:46+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `wavebreaking` | fresh run | `a8caa8f69` | 5cc8fca9 | 2026-11-10T02:14:14+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `relativistic` | fresh run | `a8caa8f69` | ba89a79a | 2026-11-10T02:14:40+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
+| case | data | simulation commit | run id | started | GPU | output directory | recorded evidence |
+|---|---|---|---|---|---|---|---|
+| `landau` | fresh run | `a8caa8f69` | 5dafbd51 | 2026-11-10T02:09:54+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/landau` | — |
+| `nonlinear` | fresh run | `a8caa8f69` | f99bfa06 | 2026-11-10T02:11:37+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/nonlinear` | — |
+| `dawson` | fresh run | `a8caa8f69` | ebb6b7ff | 2026-11-10T02:13:46+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/dawson` | — |
+| `wavebreaking` | fresh run | `a8caa8f69` | 5cc8fca9 | 2026-11-10T02:14:14+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/wavebreaking` | — |
+| `relativistic` | fresh run | `a8caa8f69` | ba89a79a | 2026-11-10T02:14:40+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/landau_damping/relativistic` | — |
 
 ## References
 

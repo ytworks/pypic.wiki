@@ -169,12 +169,12 @@ python examples/plasma_waves/analyze.py output/wiki/plasma_waves/unmagnetized --
 
 ## データの出所
 
-| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 記録済みエビデンス |
-|---|---|---|---|---|---|---|
-| `unmagnetized` | 新規実行 | `a8caa8f69` | 22186fc9 | 2026-11-10T02:00:01+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `perpendicular` | 新規実行 | `a8caa8f69` | 3f66198a | 2026-11-10T02:00:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `parallel` | 新規実行 | `a8caa8f69` | 18f46532 | 2026-11-10T02:08:10+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
-| `ion_acoustic` | 新規実行 | `a8caa8f69` | ac4405de | 2026-11-10T02:05:19+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | — |
+| ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 出力ディレクトリ | 記録済みエビデンス |
+|---|---|---|---|---|---|---|---|
+| `unmagnetized` | 新規実行 | `a8caa8f69` | 22186fc9 | 2026-11-10T02:00:01+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_waves/unmagnetized` | — |
+| `perpendicular` | 新規実行 | `a8caa8f69` | 3f66198a | 2026-11-10T02:00:39+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_waves/perpendicular` | — |
+| `parallel` | 新規実行 | `a8caa8f69` | 18f46532 | 2026-11-10T02:08:10+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_waves/parallel` | — |
+| `ion_acoustic` | 新規実行 | `a8caa8f69` | ac4405de | 2026-11-10T02:05:19+09:00 | 4 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/plasma_waves/ion_acoustic` | — |
 
 ## 参考文献
 
