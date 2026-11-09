@@ -147,3 +147,6 @@ python examples/particle_orbits/analyze.py output/wiki/particle_orbits/plane_wav
   Sim. Plasmas, 3 (1970).
 - L. D. Landau and E. M. Lifshitz, *The Classical Theory of Fields* (motion of a charge in constant
   uniform fields and in a plane wave).
+
+---
+*Numbers, charts and animations of this article: analysis commit `a80002056`, 2026-11-10.*

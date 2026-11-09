@@ -172,3 +172,6 @@ python examples/relativistic_shock/analyze.py output/wiki/relativistic_shock/pai
 - J. G. Kirk, A. W. Guthmann, Y. A. Gallant and A. Achterberg, ApJ 542, 235 (2000).
 - A. Achterberg, Y. A. Gallant, J. G. Kirk and A. W. Guthmann, MNRAS 328, 393 (2001).
 - J. L. Synge, *The Relativistic Gas* (North-Holland, 1957).
+
+---
+*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*

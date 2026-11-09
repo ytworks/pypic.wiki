@@ -167,6 +167,9 @@ python examples/two_stream/analyze.py output/wiki/two_stream/ei --movie
 
 この wiki のすべての run・図・ページは `python scripts/build_wiki.py run`、続けて `collect` と `render` で
 作り直せます（[`scripts/build_wiki.py`](https://github.com/ytworks/pypic/blob/main/scripts/build_wiki.py) 参照）。
+`run` が作るのはゲート規模の新規 run だけです。`collect` には他のページの記録済み本番 run の出力も必要で、
+これは git に入っていません（[ホーム](Home-ja#ページの作り方) 参照）。`render` だけならチェックイン済みの
+`docs/wiki/data.json` から実行できます。
 
 ## データの出所
 
@@ -182,3 +185,6 @@ python examples/two_stream/analyze.py output/wiki/two_stream/ei --movie
 
 - O. Buneman, "Dissipation of currents in ionized media", Phys. Rev. 115, 503 (1959).
 - C. K. Birdsall and A. B. Langdon, *Plasma Physics via Computer Simulation* (IOP, 1991).
+
+---
+*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*

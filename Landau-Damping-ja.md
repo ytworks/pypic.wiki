@@ -175,3 +175,6 @@ python examples/landau_damping/analyze.py output/wiki/landau_damping/landau --mo
 - C. Z. Cheng and G. Knorr, "The integration of the Vlasov equation in configuration space",
   J. Comput. Phys. 22, 330 (1976).
 - B. D. Fried and S. D. Conte, *The Plasma Dispersion Function* (Academic Press, 1961).
+
+---
+*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*

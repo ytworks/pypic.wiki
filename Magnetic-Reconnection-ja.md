@@ -2,8 +2,8 @@
 
 # 相対論的磁気リコネクション
 
-磁場エネルギーが静止質量エネルギーの 10 倍ある（磁化パラメータ σ = 10）電子陽電子
-プラズマの中で、2 枚の薄い電流シートが逆向きの磁場領域を隔てています。シートは磁気島（プラズモイド）の列に
+強く磁化した電子陽電子プラズマ（磁化パラメータ σ = B₀²/(n_b,tot mc²) = 10。
+磁場のエネルギー密度 B₀²/2 は背景プラズマの静止質量エネルギー密度の σ/2 = 5 倍）の中で、2 枚の薄い電流シートが逆向きの磁場領域を隔てています。シートは磁気島（プラズモイド）の列に
 ちぎれ、磁力線がつなぎ変わり、解放された磁場エネルギーが粒子に渡ってべき乗則のスペクトルを作ります。大きな
 本番用の計算領域では、2 つの実現で測ったべき指数が p = 2.10 と
 2.10 で、Werner et al.（2016）の σ スケーリングによる
@@ -176,3 +176,6 @@ python examples/reconnection/analyze.py output/wiki/reconnection/pair_sigma10 --
   acceleration in collisionless relativistic electron–proton reconnection", MNRAS 473, 4840 (2018).
 - E. G. Harris, "On a plasma sheath separating regions of oppositely directed magnetic field",
   Nuovo Cimento 23, 115 (1962).
+
+---
+*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*

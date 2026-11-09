@@ -155,3 +155,6 @@ python examples/plasma_expansion/analyze.py output/wiki/plasma_expansion/isother
 
 - P. Mora, "Plasma expansion into a vacuum", Phys. Rev. Lett. 90, 185002 (2003).
 - P. Mora, "Thin-foil expansion into a vacuum", Phys. Rev. E 72, 056401 (2005).
+
+---
+*Numbers, charts and animations of this article: analysis commit `a80002056`, 2026-11-10.*

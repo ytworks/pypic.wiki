@@ -132,3 +132,6 @@ python examples/filamentation/analyze.py output/wiki/filamentation/pair --movie
 - B. D. Fried, "Mechanism for instability of transverse plasma waves", Phys. Fluids 2, 337 (1959).
 - R. C. Davidson, D. A. Hammer, I. Haber and C. E. Wagner, "Nonlinear development of electromagnetic
   instabilities in anisotropic plasmas", Phys. Fluids 15, 317 (1972).
+
+---
+*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*

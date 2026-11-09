@@ -2,8 +2,10 @@
 
 # Relativistic magnetic reconnection
 
-Two thin current sheets separate regions of opposite magnetic field in an electron–positron plasma whose
-magnetic energy is ten times its rest-mass energy (magnetisation σ = 10). The
+Two thin current sheets separate regions of opposite magnetic field in a strongly magnetised
+electron–positron plasma: magnetisation σ = B₀²/(n_b,tot mc²) = 10, so the
+magnetic energy density B₀²/2 is σ/2 = 5 times the rest-mass energy
+density of the background plasma. The
 sheets tear into chains of magnetic islands (plasmoids), field lines break and reconnect, and the released
 magnetic energy goes into particles, which end up in a power-law spectrum. In the large production box the
 measured power-law index is p = 2.10 and
@@ -186,3 +188,6 @@ python examples/reconnection/analyze.py output/wiki/reconnection/pair_sigma10 --
   acceleration in collisionless relativistic electron–proton reconnection", MNRAS 473, 4840 (2018).
 - E. G. Harris, "On a plasma sheath separating regions of oppositely directed magnetic field",
   Nuovo Cimento 23, 115 (1962).
+
+---
+*Numbers, charts and animations of this article: analysis commit `a80002056`, 2026-11-10.*

@@ -181,3 +181,6 @@ python examples/plasma_waves/analyze.py output/wiki/plasma_waves/unmagnetized --
 - B. D. Fried and S. D. Conte, *The Plasma Dispersion Function* (Academic Press, 1961).
 - T. H. Stix, *Waves in Plasmas* (AIP, 1992).
 - I. B. Bernstein, "Waves in a plasma in a magnetic field", Phys. Rev. 109, 10 (1958).
+
+---
+*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*
