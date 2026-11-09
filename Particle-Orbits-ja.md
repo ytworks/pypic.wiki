@@ -144,4 +144,4 @@ python examples/particle_orbits/analyze.py output/wiki/particle_orbits/plane_wav
 - L. D. Landau and E. M. Lifshitz, *The Classical Theory of Fields*（一様な定常場と平面波の中の荷電粒子の運動）.
 
 ---
-*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*
+*この記事の数値・図・動画はコミット `4c2c58602` の解析コードで 2026-11-10 に生成しました。*

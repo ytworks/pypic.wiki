@@ -194,4 +194,4 @@ python examples/reconnection/analyze.py output/wiki/reconnection/pair_sigma10 --
   Nuovo Cimento 23, 115 (1962).
 
 ---
-*Numbers, charts and animations of this article: analysis commit `8d676fc34`, 2026-11-10.*
+*Numbers, charts and animations of this article: analysis commit `4c2c58602`, 2026-11-10.*

@@ -182,4 +182,4 @@ python examples/reconnection/analyze.py output/wiki/reconnection/pair_sigma10 --
   Nuovo Cimento 23, 115 (1962).
 
 ---
-*この記事の数値・図・動画はコミット `8d676fc34` の解析コードで 2026-11-10 に生成しました。*
+*この記事の数値・図・動画はコミット `4c2c58602` の解析コードで 2026-11-10 に生成しました。*

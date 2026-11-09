@@ -177,4 +177,4 @@ python examples/landau_damping/analyze.py output/wiki/landau_damping/landau --mo
 - B. D. Fried and S. D. Conte, *The Plasma Dispersion Function* (Academic Press, 1961).
 
 ---
-*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*
+*この記事の数値・図・動画はコミット `4c2c58602` の解析コードで 2026-11-10 に生成しました。*

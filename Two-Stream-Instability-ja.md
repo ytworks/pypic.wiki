@@ -187,4 +187,4 @@ python examples/two_stream/analyze.py output/wiki/two_stream/ei --movie
 - C. K. Birdsall and A. B. Langdon, *Plasma Physics via Computer Simulation* (IOP, 1991).
 
 ---
-*この記事の数値・図・動画はコミット `a80002056` の解析コードで 2026-11-10 に生成しました。*
+*この記事の数値・図・動画はコミット `4c2c58602` の解析コードで 2026-11-10 に生成しました。*

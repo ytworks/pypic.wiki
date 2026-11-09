@@ -181,4 +181,4 @@ python examples/relativistic_shock/analyze.py output/wiki/relativistic_shock/pai
 - J. L. Synge, *The Relativistic Gas* (North-Holland, 1957).
 
 ---
-*Numbers, charts and animations of this article: analysis commit `a80002056`, 2026-11-10.*
+*Numbers, charts and animations of this article: analysis commit `4c2c58602`, 2026-11-10.*

@@ -189,4 +189,4 @@ python examples/plasma_waves/analyze.py output/wiki/plasma_waves/unmagnetized --
 - I. B. Bernstein, "Waves in a plasma in a magnetic field", Phys. Rev. 109, 10 (1958).
 
 ---
-*Numbers, charts and animations of this article: analysis commit `a80002056`, 2026-11-10.*
+*Numbers, charts and animations of this article: analysis commit `4c2c58602`, 2026-11-10.*
