@@ -10,6 +10,7 @@
 - [Relativistic pair shock](Relativistic-Shock)
 - [Relativistic magnetic reconnection](Magnetic-Reconnection)
 - [Bow shock of a magnetised planet](Bow-Shock)
+- [Blast wave around a magnetised body](Blast-Wave)
 
 **日本語**
 
@@ -23,3 +24,4 @@
 - [相対論的電子陽電子衝撃波](Relativistic-Shock-ja)
 - [相対論的磁気リコネクション](Magnetic-Reconnection-ja)
 - [磁化惑星のバウショック](Bow-Shock-ja)
+- [磁化天体のまわりの爆風](Blast-Wave-ja)
