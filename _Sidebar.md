@@ -9,6 +9,7 @@
 - [Plasma expansion into vacuum (Mora 2003)](Plasma-Expansion)
 - [Relativistic pair shock](Relativistic-Shock)
 - [Relativistic magnetic reconnection](Magnetic-Reconnection)
+- [Bow shock of a magnetised planet](Bow-Shock)
 
 **日本語**
 
@@ -21,3 +22,4 @@
 - [真空へのプラズマ膨張（Mora 2003）](Plasma-Expansion-ja)
 - [相対論的電子陽電子衝撃波](Relativistic-Shock-ja)
 - [相対論的磁気リコネクション](Magnetic-Reconnection-ja)
+- [磁化惑星のバウショック](Bow-Shock-ja)
