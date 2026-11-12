@@ -60,37 +60,37 @@ v_sw = 0.250 c で進みます。IMF は +z、双極子モーメントは −z �
 - **run の長さ**: 通過時間 L_x/v_sw の 3 倍で、IMF のイオン旋回周波数で
   Ω_ci t = 22.5 です。
 
-| ケース | `gate` |
-|---|---|
-| **データ** | 新規実行 |
-| **解法** | explicit |
-| **格子数** | 240 × 320 × 320 |
-| **計算領域 [c/ω_pe]** | 120 × 160 × 160 |
-| **Δx [c/ω_pe]** | 0.5 |
-| **Δt [1/ω_pe]** | 0.25 |
-| **ステップ数** | 5,760 |
-| **終了時刻 [1/ω_pe]** | 1440 |
-| **セルあたり粒子数** | 8 |
-| **マクロ粒子数** | 391,940,798 |
-| **粒子種** | e (q=-1, m=1): n=1, u=(0.2582, 0, 0), θ=0.01<br>i (q=+1, m=16): n=1, u=(0.2582, 0, 0), θ=0.000625 |
-| **境界条件** | x: open + paired inflow/open, y: open + flux inflow, z: open + flux inflow, absorbing sphere: radius 13.33 at (50, 80, 80) |
-| **外部場・初期場** | external E=(0, 0.0625, -0), external B=(0, 0, 0.25), external dipole m=(0, 0, -5657) at (50, 80, 80) |
-| **電流フィルタ** | 二項フィルタ 4 パス |
-| **GPU 数** | 8 |
-| **計算時間** | 263 s |
+| ケース | `gate` | `dp10` |
+|---|---|---|
+| **データ** | 新規実行 | 記録済み本番実行 |
+| **解法** | explicit | explicit |
+| **格子数** | 240 × 320 × 320 | 480 × 640 × 640 |
+| **計算領域 [c/ω_pe]** | 120 × 160 × 160 | 240 × 320 × 320 |
+| **Δx [c/ω_pe]** | 0.5 | 0.5 |
+| **Δt [1/ω_pe]** | 0.25 | 0.25 |
+| **ステップ数** | 5,760 | 11,520 |
+| **終了時刻 [1/ω_pe]** | 1440 | 2880 |
+| **セルあたり粒子数** | 8 | 8 |
+| **マクロ粒子数** | 391,940,798 | 3,135,541,246 |
+| **粒子種** | e (q=-1, m=1): n=1, u=(0.2582, 0, 0), θ=0.01<br>i (q=+1, m=16): n=1, u=(0.2582, 0, 0), θ=0.000625 | e (q=-1, m=1): n=1, u=(0.2582, 0, 0), θ=0.01<br>i (q=+1, m=16): n=1, u=(0.2582, 0, 0), θ=0.000625 |
+| **境界条件** | x: open + paired inflow/open, y: open + flux inflow, z: open + flux inflow, absorbing sphere: radius 13.33 at (50, 80, 80) | x: open + paired inflow/open, y: open + flux inflow, z: open + flux inflow, absorbing sphere: radius 26.67 at (100, 160, 160) |
+| **外部場・初期場** | external E=(0, 0.0625, -0), external B=(0, 0, 0.25), external dipole m=(0, 0, -5657) at (50, 80, 80) | external E=(0, 0.0625, -0), external B=(0, 0, 0.25), external dipole m=(0, 0, -4.525e+04) at (100, 160, 160) |
+| **電流フィルタ** | 二項フィルタ 4 パス | 二項フィルタ 4 パス |
+| **GPU 数** | 8 | 8 |
+| **計算時間** | 263 s | 60.1 min |
 
 <details><summary>プランナーのパラメータ</summary>
 
-| プランナーのパラメータ | `gate` |
-|---|---|
-| `mass_ratio` | 16 |
-| `mach_alfven` | 4 |
-| `wpe_wce` | 4 |
-| `vte` | 0.1 |
-| `dp` | 5 |
-| `box` | 6 × 8 × 8 |
-| `ppc` | 8 |
-| `crossings` | 3 |
+| プランナーのパラメータ | `gate` | `dp10` |
+|---|---|---|
+| `mass_ratio` | 16 | 16 |
+| `mach_alfven` | 4 | 4 |
+| `wpe_wce` | 4 | 4 |
+| `vte` | 0.1 | 0.1 |
+| `dp` | 5 | 10 |
+| `box` | 6 × 8 × 8 | 6 × 8 × 8 |
+| `ppc` | 8 | 8 |
+| `crossings` | 3 | 3 |
 
 </details>
 
@@ -138,6 +138,18 @@ v_sw = 0.250 c で進みます。IMF は +z、双極子モーメントは −z �
   57% まで埋まります。
 - **run ごとの差**: GPU の電流堆積はアトミック加算で、加算の順序が run ごとに変わります。同じシードで
   この設定を繰り返し実行すると、上の距離は 3 桁目が、球の電荷は 2 % 異なります（4 回の実行で +730 から +749）。
+- **より大きい磁気圏**（`dp10`、記録つきの run）: R_mp = 10 d_i（上の run は
+  5 d_i）、開始時の粒子数は 3,135,541,246 個です。磁気圏界面は
+  0.940 R_mp、衝撃波は 1.439 R_mp にあります（Spreiter et al.
+  1966 の値は 1.371）。日下点線上の最大密度は 3.77 n₀、
+  シースの厚さは磁気圏界面の距離の 0.53 倍です。この run はゲートの基準を満たします。
+  stand-off 距離の図の 2 つ目の点がこの run です。
+
+  <details><summary>`dp10` の日下点線</summary>
+
+  ![dp10](images/bow_shock/dp10-bow_shock.png)
+
+  </details>
 - **エネルギー**は監視のみです（explicit スキーム）。
 
 ## 再現方法
@@ -153,6 +165,7 @@ python examples/bow_shock/analyze.py output/wiki/bow_shock/gate --movie
 | ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 出力ディレクトリ | 記録済みエビデンス |
 |---|---|---|---|---|---|---|---|
 | `gate` | 新規実行 | `39acb7fca` | 465c39b0 | 2026-11-11T05:51:09+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/bow_shock/gate` | — |
+| `dp10` | 記録済み本番実行 | `4d55109b5` | 4b073ac2 | 2026-11-11T21:07:55+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/bow_shock/dp10` | `bench/results/2026-11-11-4d55109b5-example-bow_shock-dp10-run-4b073ac2.json` |
 
 ## 参考文献
 
@@ -167,4 +180,4 @@ python examples/bow_shock/analyze.py output/wiki/bow_shock/gate --movie
 - E. R. Priest, *Solar Magnetohydrodynamics* (Reidel, 1982).
 
 ---
-*この記事の数値・図・動画はコミット `9ba2a6518` の解析コードで 2026-11-11 に生成しました。*
+*この記事の数値・図・動画はコミット `a3b3c722e` の解析コードで 2026-11-12 に生成しました。*

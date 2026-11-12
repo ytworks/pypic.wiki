@@ -74,37 +74,37 @@ B₀ and the dipole moment are along +z.
   and keeps their charge, as an insulating body at floating potential.
 - **Run length**: 1.25 R_B/V_d, which is Ω_ci t = 6.9.
 
-| case | `gate` |
-|---|---|
-| **data** | fresh run |
-| **solver** | explicit |
-| **grid (cells)** | 384 × 384 × 384 |
-| **box [c/ω_pe]** | 192 × 192 × 192 |
-| **Δx [c/ω_pe]** | 0.5 |
-| **Δt [1/ω_pe]** | 0.25 |
-| **steps** | 1,760 |
-| **t_end [1/ω_pe]** | 440 |
-| **particles per cell** | 8 |
-| **macro-particles** | 943,088,238 |
-| **species** | e (q=-1, m=1): n=1, θ=0.01<br>i (q=+1, m=16): n=1, θ=0.000625<br>de (q=-1, m=1): n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r<br>di (q=+1, m=16): n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r |
-| **boundaries** | x: open + flux inflow, y: open + flux inflow, z: open + flux inflow, absorbing sphere: radius 4.267 at (96, 96, 96) |
-| **external / initial fields** | external B=(0, 0, 0.25), external dipole m=(0, 0, 65.54) at (96, 96, 96) |
-| **current filter** | binomial, 4 passes |
-| **GPUs** | 8 |
-| **wall time** | 164 s |
+| case | `gate` | `rm12` |
+|---|---|---|
+| **data** | fresh run | recorded production run |
+| **solver** | explicit | explicit |
+| **grid (cells)** | 384 × 384 × 384 | 576 × 576 × 576 |
+| **box [c/ω_pe]** | 192 × 192 × 192 | 288 × 288 × 288 |
+| **Δx [c/ω_pe]** | 0.5 | 0.5 |
+| **Δt [1/ω_pe]** | 0.25 | 0.25 |
+| **steps** | 1,760 | 2,640 |
+| **t_end [1/ω_pe]** | 440 | 660 |
+| **particles per cell** | 8 | 8 |
+| **macro-particles** | 943,088,238 | 3,182,921,842 |
+| **species** | e (q=-1, m=1): n=1, θ=0.01<br>i (q=+1, m=16): n=1, θ=0.000625<br>de (q=-1, m=1): n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r<br>di (q=+1, m=16): n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r | e (q=-1, m=1): n=1, θ=0.01<br>i (q=+1, m=16): n=1, θ=0.000625<br>de (q=-1, m=1): n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r<br>di (q=+1, m=16): n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r |
+| **boundaries** | x: open + flux inflow, y: open + flux inflow, z: open + flux inflow, absorbing sphere: radius 4.267 at (96, 96, 96) | x: open + flux inflow, y: open + flux inflow, z: open + flux inflow, absorbing sphere: radius 6.4 at (144, 144, 144) |
+| **external / initial fields** | external B=(0, 0, 0.25), external dipole m=(0, 0, 65.54) at (96, 96, 96) | external B=(0, 0, 0.25), external dipole m=(0, 0, 221.2) at (144, 144, 144) |
+| **current filter** | binomial, 4 passes | binomial, 4 passes |
+| **GPUs** | 8 | 8 |
+| **wall time** | 164 s | 12.6 min |
 
 <details><summary>Planner parameters</summary>
 
-| planner parameter | `gate` |
-|---|---|
-| `mass_ratio` | 16 |
-| `mach_alfven` | 3 |
-| `wpe_wce` | 4 |
-| `vte` | 0.1 |
-| `rm` | 8 |
-| `half_width` | 1.44 |
-| `ppc` | 8 |
-| `run` | 1.25 |
+| planner parameter | `gate` | `rm12` |
+|---|---|---|
+| `mass_ratio` | 16 | 16 |
+| `mach_alfven` | 3 | 3 |
+| `wpe_wce` | 4 | 4 |
+| `vte` | 0.1 | 0.1 |
+| `rm` | 8 | 12 |
+| `half_width` | 1.44 | 1.44 |
+| `ppc` | 8 | 8 |
+| `run` | 1.25 | 1.25 |
 
 </details>
 
@@ -161,6 +161,18 @@ The gate criteria were fixed before the first run.
   did not show a level of the charge; the potential of the body is reported, not gated.
 - **Particle number**: the particle arrays reach 67% of their capacity on the
   fullest rank.
+- **A larger R_m / d_i** (`rm12`, a recorded run): R_m = 12 d_i against
+  8 d_i in the run above, 3,182,921,842 particles. The debris ions reach
+  56.4 d_e across the field, 1.15 times the
+  scaling of Le et al. (2021), against 1.21 times in the run above. The
+  front moves at 2.09 times the fast magnetosonic speed and the largest ring
+  mean of B_z is 2.87 B₀. The run passes the gate criteria.
+
+  <details><summary>Front, debris and cavity of `rm12`</summary>
+
+  ![rm12](images/blast_wave/rm12-blast_wave.png)
+
+  </details>
 - **Run-to-run differences**: this run and three earlier FP64 runs of the configuration with the same
   seed give the same front speed, ring mean and symmetry in all digits and the same Δ98 in 12 digits;
   the other values differ by 4e-5 of their value or less. A run with `precision: mixed` passes the same
@@ -179,6 +191,7 @@ python examples/blast_wave/analyze.py output/wiki/blast_wave/gate --movie
 | case | data | simulation commit | run id | started | GPU | output directory | recorded evidence |
 |---|---|---|---|---|---|---|---|
 | `gate` | fresh run | `3752d3211` | 4f8a4615 | 2026-11-11T17:46:48+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/blast_wave/gate` | — |
+| `rm12` | recorded production run | `c58f533c5` | 031fb299 | 2026-11-11T20:48:46+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/blast_wave/rm12` | `bench/results/2026-11-11-c58f533c5-example-blast_wave-rm12-run-031fb299.json` |
 
 ## References
 
@@ -194,4 +207,4 @@ python examples/blast_wave/analyze.py output/wiki/blast_wave/gate --movie
   magnetic field", Contrib. Plasma Phys. 49, 351 (2009).
 
 ---
-*Numbers, charts and animations of this article: analysis commit `3752d3211`, 2026-11-11.*
+*Numbers, charts and animations of this article: analysis commit `a3b3c722e`, 2026-11-12.*

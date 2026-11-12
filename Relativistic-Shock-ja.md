@@ -39,37 +39,37 @@ p ≈ 2.2〜2.3（Kirk et al. 2000; Achterberg et al. 2001）で、最大エネ�
 フィルタで、相対論的な流れの数値チェレンコフ不安定性を抑えます。有効な時間は、反対側の壁に開く真空の隙間で
 t < L_x/(1 + β_sh) に制限されます。
 
-| ケース | `pair_2d` | `pair_2d_long` | `pair_2d_long_run2` | `pair_3d` |
-|---|---|---|---|---|
-| **データ** | 新規実行 | 記録済み本番実行 | 記録済み本番実行 | 記録済み本番実行 |
-| **解法** | explicit | explicit | explicit | explicit |
-| **格子数** | 1,632 × 80 × 4 | 8,128 × 160 × 4 | 8,128 × 160 × 4 | 1,792 × 64 × 64 |
-| **計算領域 [c/ω_pe]** | 632.1 × 30.98 × 1.549 | 3148 × 61.97 × 1.549 | 3148 × 61.97 × 1.549 | 867.5 × 30.98 × 30.98 |
-| **Δx [c/ω_pe]** | 0.3873 | 0.3873 | 0.3873 | 0.4841 |
-| **Δt [1/ω_pe]** | 0.1936 | 0.1936 | 0.1936 | 0.2421 |
-| **ステップ数** | 2,066 | 10,328 | 10,328 | 2,479 |
-| **終了時刻 [1/ω_pe]** | 400.1 | 2000 | 2000 | 600.1 |
-| **セルあたり粒子数** | 4 | 8 | 8 | 4 |
-| **マクロ粒子数** | 4,177,920 | 83,230,720 | 83,230,720 | 58,720,256 |
-| **粒子種** | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 |
-| **境界条件** | x: reflecting, y: periodic, z: periodic | x: reflecting, y: periodic, z: periodic | x: reflecting, y: periodic, z: periodic | x: reflecting, y: periodic, z: periodic |
-| **外部場・初期場** | なし | なし | なし | なし |
-| **電流フィルタ** | 二項フィルタ 4 パス | 二項フィルタ 4 パス | 二項フィルタ 4 パス | 二項フィルタ 4 パス |
-| **GPU 数** | 4 | 8 | 8 | 8 |
-| **計算時間** | 29 s | 461 s | 463 s | 108 s |
+| ケース | `pair_2d` | `pair_2d_long` | `pair_2d_long_run2` | `pair_3d` | `pair_2d_t4000` | `pair_2d_tail` |
+|---|---|---|---|---|---|---|
+| **データ** | 新規実行 | 記録済み本番実行 | 記録済み本番実行 | 記録済み本番実行 | 記録済み本番実行 | 記録済み本番実行 |
+| **解法** | explicit | explicit | explicit | explicit | explicit | explicit |
+| **格子数** | 1,632 × 80 × 4 | 8,128 × 160 × 4 | 8,128 × 160 × 4 | 1,792 × 64 × 64 | 16,256 × 160 × 4 | 32,512 × 160 × 4 |
+| **計算領域 [c/ω_pe]** | 632.1 × 30.98 × 1.549 | 3148 × 61.97 × 1.549 | 3148 × 61.97 × 1.549 | 867.5 × 30.98 × 30.98 | 6296 × 61.97 × 1.549 | 1.259e+04 × 61.97 × 1.549 |
+| **Δx [c/ω_pe]** | 0.3873 | 0.3873 | 0.3873 | 0.4841 | 0.3873 | 0.3873 |
+| **Δt [1/ω_pe]** | 0.1936 | 0.1936 | 0.1936 | 0.2421 | 0.1936 | 0.1936 |
+| **ステップ数** | 2,066 | 10,328 | 10,328 | 2,479 | 20,656 | 41,312 |
+| **終了時刻 [1/ω_pe]** | 400.1 | 2000 | 2000 | 600.1 | 4000 | 8000 |
+| **セルあたり粒子数** | 4 | 8 | 8 | 4 | 8 | 8 |
+| **マクロ粒子数** | 4,177,920 | 83,230,720 | 83,230,720 | 58,720,256 | 166,461,440 | 332,922,880 |
+| **粒子種** | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 | electron (q=-1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001<br>positron (q=+1, m=1): n=1, u=(-14.97, 0, 0), θ=0.0001 |
+| **境界条件** | x: reflecting, y: periodic, z: periodic | x: reflecting, y: periodic, z: periodic | x: reflecting, y: periodic, z: periodic | x: reflecting, y: periodic, z: periodic | x: reflecting, y: periodic, z: periodic | x: reflecting, y: periodic, z: periodic |
+| **外部場・初期場** | なし | なし | なし | なし | なし | なし |
+| **電流フィルタ** | 二項フィルタ 4 パス | 二項フィルタ 4 パス | 二項フィルタ 4 パス | 二項フィルタ 4 パス | 二項フィルタ 4 パス | 二項フィルタ 4 パス |
+| **GPU 数** | 4 | 8 | 8 | 8 | 8 | 8 |
+| **計算時間** | 29 s | 461 s | 463 s | 108 s | 10.5 min | 41.1 min |
 
 <details><summary>プランナーのパラメータ</summary>
 
-| プランナーのパラメータ | `pair_2d` | `pair_2d_long` | `pair_2d_long_run2` | `pair_3d` |
-|---|---|---|---|---|
-| `gamma0` | 15 | 15 | 15 | 15 |
-| `t_end` | 400 | 2,000 | 2,000 | 600 |
-| `cells_per_skin` | 10 | 10 | 10 | 8 |
-| `Ly_skin` | 8 | 16 | 16 | 8 |
-| `nz` | 4 | 4 | 4 | — |
-| `ppc` | 4 | 8 | 8 | 4 |
-| `filter_passes` | 4 | 4 | 4 | 4 |
-| `nz_skin` | — | — | — | 8 |
+| プランナーのパラメータ | `pair_2d` | `pair_2d_long` | `pair_2d_long_run2` | `pair_3d` | `pair_2d_t4000` | `pair_2d_tail` |
+|---|---|---|---|---|---|---|
+| `gamma0` | 15 | 15 | 15 | 15 | 15 | 15 |
+| `t_end` | 400 | 2,000 | 2,000 | 600 | 4,000 | 8,000 |
+| `cells_per_skin` | 10 | 10 | 10 | 8 | 10 | 10 |
+| `Ly_skin` | 8 | 16 | 16 | 8 | 16 | 16 |
+| `nz` | 4 | 4 | 4 | — | 4 | 4 |
+| `ppc` | 4 | 8 | 8 | 4 | 8 | 8 |
+| `filter_passes` | 4 | 4 | 4 | 4 | 4 | 4 |
+| `nz_skin` | — | — | — | 8 | — | — |
 
 </details>
 
@@ -101,6 +101,8 @@ t < L_x/(1 + β_sh) に制限されます。
 | `pair_2d` | 2 次元 | 0.475 / 0.497 | -4.5% | 3.07 / 3.01 | +2.1% | ±10 % |
 | `pair_2d_long` | 2 次元 | 0.468 / 0.497 | -5.9% | 3.21 / 3.01 | +6.9% | 報告のみ |
 | `pair_2d_long_run2` | 2 次元 | 0.459 / 0.497 | -7.6% | 3.25 / 3.01 | +8.1% | 報告のみ |
+| `pair_2d_t4000` | 2 次元 | 0.460 / 0.497 | -7.5% | 3.16 / 3.01 | +5.1% | 報告のみ |
+| `pair_2d_tail` | 2 次元 | 0.463 / 0.497 | -7.0% | 3.11 / 3.01 | +3.6% | 報告のみ |
 | `pair_3d` | 3 次元 | 0.320 / 0.332 | -3.7% | 4.15 / 4.01 | +3.5% | 報告のみ |
 
 3 次元の run は 3 次元気体の値（β_sh ≈ 1/3、n₂/n₁ ≈ 4）に、準 2 次元の run は 2 次元気体の値（β_sh ≈ 1/2、
@@ -118,10 +120,12 @@ n₂/n₁ ≈ 3）に跳びます。衝撃波は、粒子がいくつの方向�
 
 `pair_3d`（3 次元、t = 600）。
 
-<details><summary>pair_2d（ゲート）と長時間 run の 2 つ目の実現</summary>
+<details><summary>pair_2d（ゲート）、長時間 run の 2 つ目の実現、t = 4000 と t = 8000 までの run</summary>
 
 ![pair_2d](images/relativistic_shock/pair_2d-shock.png)
 ![pair_2d_long_run2](images/relativistic_shock/pair_2d_long_run2-shock.png)
+![pair_2d_t4000](images/relativistic_shock/pair_2d_t4000-shock.png)
+![pair_2d_tail](images/relativistic_shock/pair_2d_tail-shock.png)
 
 </details>
 
@@ -131,12 +135,33 @@ n₂/n₁ ≈ 3）に跳びます。衝撃波は、粒子がいくつの方向�
 |---|---|---|---|---|
 | `pair_2d_long` | 15.2% | 3.91 ± 0.03 | α = 0.36 | 0.0079 |
 | `pair_2d_long_run2` | 15.7% | 3.85 ± 0.03 | α = 0.41 | 0.0067 |
+| `pair_2d_t4000`（t = 4000） | 16.3% | 4.00 ± 0.06 | α = 0.21 | 0.0040 |
+| `pair_2d_tail`（t = 8000） | 18.3% | 3.86 ± 0.10 | α = 0.10 | 0.0021 |
 | 文献（2 次元、収束後） | — | ≈ 2.4 | α = 0.5 | — |
 
-テイルはできていますが、t = 2000 ω_pe⁻¹（相対論的プラズマ時間 √γ₀/ω_pe の約 520 倍）ではまだ若く、その指数
-（3.9）は収束値 2.4 よりずっと急です。Spitkovsky はこれを約 8700
-ω_pe⁻¹ で測っています。収束したテイルには t ≳ 8000 ω_pe⁻¹ と、準 2 次元で約 10⁹ 個の粒子が必要です
-（ロードマップ項目 R11）。
+**t = 8000 ω_pe⁻¹ まで、伸びたテイルは現れません。** `pair_2d_long` とその 2 つ目の実現は t = 2000
+（相対論的プラズマ時間 √γ₀/ω_pe の約 520 倍）で終わります。`pair_2d_t4000` と `pair_2d_tail` は、同じ設定を
+より長い計算領域で t = 4000 と t = 8000 まで進めたものです（後者の粒子数は
+332,922,880）。
+
+- **指数**: t = 2000 で 3.91 と
+  3.85、t = 4000 で
+  4.00 ± 0.06
+  （スペクトルの時刻 t = 3919）、t = 8000 の run で
+  3.86 ± 0.10
+  （t = 7838）です。フィットの区間はどれも、γ dN/dγ のピークの 3 倍から
+  カットオフの 0.7 倍まで（最後の run では γ ≈ 43–136）
+  です。指数は収束値 2.4 に近づきません（Spitkovsky (2008) はこれを約 8700 ω_pe⁻¹ で測っています）。
+- **最大エネルギー**: スペクトルの最大の γ は `pair_2d_t4000` の終了時に
+  172、`pair_2d_tail` の終了時に
+  195 です。増加は +13 % で、
+  γ_max ∝ t^1/2 なら +41 % になるはずです。フィットした指数 α は run が長いほど小さくなります（表の右から
+  2 列目）。
+- **非熱的な割合**: 4 つの run すべてで 15–18 % です。
+
+この設定（横幅 62 c/ω_pe = 相対論的スキン長の 16 倍、セルあたり 8 粒子、4 パスの電流フィルタ）では、時間を
+延ばすだけでは発表されているテイルになりません。どの条件がテイルを抑えているかは、ここでは切り分けて
+いません（ロードマップ項目 R11）。
 
 ## 補足
 
@@ -162,6 +187,8 @@ python examples/relativistic_shock/analyze.py output/wiki/relativistic_shock/pai
 | `pair_2d_long` | 記録済み本番実行 | `200af1306` | — | 2026-11-09T22:55:51+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_2d_long` | `bench/results/2026-11-09-200af1306-example-relativistic_shock-pair_2d_long.json` |
 | `pair_2d_long_run2` | 記録済み本番実行 | `20b2e74c1` | 40c0ca85 | 2026-11-10T00:44:43+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_2d_long_run2` | `bench/results/2026-11-10-20b2e74c1-example-relativistic_shock-pair_2d_long-run-40c0ca85.json` |
 | `pair_3d` | 記録済み本番実行 | `3bec889ef` | — | 2026-11-09T22:17:18+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_3d` | `bench/results/2026-11-09-3bec889ef-example-relativistic_shock-pair_3d.json` |
+| `pair_2d_t4000` | 記録済み本番実行 | `29451458d` | 014c11db | 2026-11-11T22:48:35+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_2d_t4000` | `bench/results/2026-11-11-29451458d-example-relativistic_shock-pair_2d_t4000-run-014c11db.json` |
+| `pair_2d_tail` | 記録済み本番実行 | `29451458d` | b012ba98 | 2026-11-11T22:59:11+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/relativistic_shock/pair_2d_tail` | `bench/results/2026-11-11-29451458d-example-relativistic_shock-pair_2d_tail-run-b012ba98.json` |
 
 ## 参考文献
 
@@ -175,4 +202,4 @@ python examples/relativistic_shock/analyze.py output/wiki/relativistic_shock/pai
 - J. L. Synge, *The Relativistic Gas* (North-Holland, 1957).
 
 ---
-*この記事の数値・図・動画はコミット `4c2c58602` の解析コードで 2026-11-10 に生成しました。*
+*この記事の数値・図・動画はコミット `a3b3c722e` の解析コードで 2026-11-12 に生成しました。*

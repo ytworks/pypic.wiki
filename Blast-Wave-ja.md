@@ -70,37 +70,37 @@ M は波面のアルヴェン・マッハ数です。
   （浮遊電位の絶縁体）。
 - **run の長さ**: 1.25 R_B/V_d で、Ω_ci t = 6.9 です。
 
-| ケース | `gate` |
-|---|---|
-| **データ** | 新規実行 |
-| **解法** | explicit |
-| **格子数** | 384 × 384 × 384 |
-| **計算領域 [c/ω_pe]** | 192 × 192 × 192 |
-| **Δx [c/ω_pe]** | 0.5 |
-| **Δt [1/ω_pe]** | 0.25 |
-| **ステップ数** | 1,760 |
-| **終了時刻 [1/ω_pe]** | 440 |
-| **セルあたり粒子数** | 8 |
-| **マクロ粒子数** | 943,088,238 |
-| **粒子種** | e (q=-1, m=1): n=1, θ=0.01<br>i (q=+1, m=16): n=1, θ=0.000625<br>de (q=-1, m=1): n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r<br>di (q=+1, m=16): n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r |
-| **境界条件** | x: open + flux inflow, y: open + flux inflow, z: open + flux inflow, absorbing sphere: radius 4.267 at (96, 96, 96) |
-| **外部場・初期場** | external B=(0, 0, 0.25), external dipole m=(0, 0, 65.54) at (96, 96, 96) |
-| **電流フィルタ** | 二項フィルタ 4 パス |
-| **GPU 数** | 8 |
-| **計算時間** | 164 s |
+| ケース | `gate` | `rm12` |
+|---|---|---|
+| **データ** | 新規実行 | 記録済み本番実行 |
+| **解法** | explicit | explicit |
+| **格子数** | 384 × 384 × 384 | 576 × 576 × 576 |
+| **計算領域 [c/ω_pe]** | 192 × 192 × 192 | 288 × 288 × 288 |
+| **Δx [c/ω_pe]** | 0.5 | 0.5 |
+| **Δt [1/ω_pe]** | 0.25 | 0.25 |
+| **ステップ数** | 1,760 | 2,640 |
+| **終了時刻 [1/ω_pe]** | 440 | 660 |
+| **セルあたり粒子数** | 8 | 8 |
+| **マクロ粒子数** | 943,088,238 | 3,182,921,842 |
+| **粒子種** | e (q=-1, m=1): n=1, θ=0.01<br>i (q=+1, m=16): n=1, θ=0.000625<br>de (q=-1, m=1): n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r<br>di (q=+1, m=16): n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r | e (q=-1, m=1): n=1, θ=0.01<br>i (q=+1, m=16): n=1, θ=0.000625<br>de (q=-1, m=1): n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r; n=4.12781, θ=0.01, gauss along r<br>di (q=+1, m=16): n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r; n=4.12781, θ=0.000625, gauss along r |
+| **境界条件** | x: open + flux inflow, y: open + flux inflow, z: open + flux inflow, absorbing sphere: radius 4.267 at (96, 96, 96) | x: open + flux inflow, y: open + flux inflow, z: open + flux inflow, absorbing sphere: radius 6.4 at (144, 144, 144) |
+| **外部場・初期場** | external B=(0, 0, 0.25), external dipole m=(0, 0, 65.54) at (96, 96, 96) | external B=(0, 0, 0.25), external dipole m=(0, 0, 221.2) at (144, 144, 144) |
+| **電流フィルタ** | 二項フィルタ 4 パス | 二項フィルタ 4 パス |
+| **GPU 数** | 8 | 8 |
+| **計算時間** | 164 s | 12.6 min |
 
 <details><summary>プランナーのパラメータ</summary>
 
-| プランナーのパラメータ | `gate` |
-|---|---|
-| `mass_ratio` | 16 |
-| `mach_alfven` | 3 |
-| `wpe_wce` | 4 |
-| `vte` | 0.1 |
-| `rm` | 8 |
-| `half_width` | 1.44 |
-| `ppc` | 8 |
-| `run` | 1.25 |
+| プランナーのパラメータ | `gate` | `rm12` |
+|---|---|---|
+| `mass_ratio` | 16 | 16 |
+| `mach_alfven` | 3 | 3 |
+| `wpe_wce` | 4 | 4 |
+| `vte` | 0.1 | 0.1 |
+| `rm` | 8 | 12 |
+| `half_width` | 1.44 | 1.44 |
+| `ppc` | 8 | 8 |
+| `run` | 1.25 | 1.25 |
 
 </details>
 
@@ -153,6 +153,18 @@ B₀ に垂直な面の B_z と 8 本の線上の波面、B₀ を含む面の�
   （e n₀ d_e³ 単位）を持ちます。デブリのない静止プラズマの試験では、電荷が一定値に落ち着くことを確認できません
   でした。球の電位は報告のみで、ゲートの基準ではありません。
 - **粒子数**: 粒子配列は、最も埋まったランクで容量の 67% まで埋まります。
+- **より大きい R_m / d_i**（`rm12`、記録つきの run）: R_m = 12 d_i（上の run は
+  8 d_i）、粒子数は 3,182,921,842 個です。デブリのイオンは磁場を横切る方向に
+  56.4 d_e まで届きます。Le et al. (2021) のスケーリングの
+  1.15 倍です（上の run は 1.21 倍）。
+  波面は速い磁気音波の速度の 2.09 倍で進み、B_z の円周平均の最大値は
+  2.87 B₀ です。この run はゲートの基準を満たします。
+
+  <details><summary>`rm12` の波面、デブリ、空洞</summary>
+
+  ![rm12](images/blast_wave/rm12-blast_wave.png)
+
+  </details>
 - **run ごとの差**: この run と、同じシードの以前の FP64 の run 3 回で、波面の速度、円周平均、対称性は
   全桁で、Δ98 は 12 桁で一致しました。ほかの値の差は、値の 4e-5 以下でした。`precision: mixed` の run も
   同じ基準を満たしました。その記録は、リポジトリのゲート記録にあります。
@@ -170,6 +182,7 @@ python examples/blast_wave/analyze.py output/wiki/blast_wave/gate --movie
 | ケース | データ | シミュレーションのコミット | run id | 開始時刻 | GPU | 出力ディレクトリ | 記録済みエビデンス |
 |---|---|---|---|---|---|---|---|
 | `gate` | 新規実行 | `3752d3211` | 4f8a4615 | 2026-11-11T17:46:48+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/wiki/blast_wave/gate` | — |
+| `rm12` | 記録済み本番実行 | `c58f533c5` | 031fb299 | 2026-11-11T20:48:46+09:00 | 8 × NVIDIA RTX PRO 6000 Blackwell Server Edition | `output/blast_wave/rm12` | `bench/results/2026-11-11-c58f533c5-example-blast_wave-rm12-run-031fb299.json` |
 
 ## 参考文献
 
@@ -185,4 +198,4 @@ python examples/blast_wave/analyze.py output/wiki/blast_wave/gate --movie
   magnetic field", Contrib. Plasma Phys. 49, 351 (2009).
 
 ---
-*この記事の数値・図・動画はコミット `3752d3211` の解析コードで 2026-11-11 に生成しました。*
+*この記事の数値・図・動画はコミット `a3b3c722e` の解析コードで 2026-11-12 に生成しました。*

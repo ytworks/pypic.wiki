@@ -139,4 +139,4 @@ python examples/filamentation/analyze.py output/wiki/filamentation/pair --movie
   instabilities in anisotropic plasmas", Phys. Fluids 15, 317 (1972).
 
 ---
-*Numbers, charts and animations of this article: analysis commit `4c2c58602`, 2026-11-10.*
+*Numbers, charts and animations of this article: analysis commit `a3b3c722e`, 2026-11-12.*
