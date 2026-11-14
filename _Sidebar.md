@@ -12,6 +12,7 @@
 - [Bow shock of a magnetised planet](Bow-Shock)
 - [Blast wave around a magnetised body](Blast-Wave)
 - [Plasma wakefield of a laser pulse and of an electron bunch](Plasma-Wakefield)
+- [Alfvénic wave carried by a flow into a shock](Alfven-Inflow)
 
 **日本語**
 
@@ -27,3 +28,4 @@
 - [磁化惑星のバウショック](Bow-Shock-ja)
 - [磁化天体のまわりの爆風](Blast-Wave-ja)
 - [レーザーパルスと電子バンチのプラズマ航跡場](Plasma-Wakefield-ja)
+- [流れに運ばれて衝撃波へ入るアルヴェン的な波](Alfven-Inflow-ja)
